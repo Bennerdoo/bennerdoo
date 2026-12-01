@@ -3,7 +3,7 @@ i automate things that shouldn't be manual like pipelines, deployments, ML workf
 i also build the software that runs on that infrastructure, from backend APIs to web UIs,  
 because understanding the full stack makes you a better engineer at every layer.
 
-computer science student @ multimedia university of kenya · based in nairobi
+
 
 ---
 
